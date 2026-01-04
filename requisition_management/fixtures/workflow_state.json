@@ -1,0 +1,47 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-04 18:17:45.714007",
+  "name": "Pending Branch Manager Approval",
+  "style": "",
+  "workflow_state_name": "Pending Branch Manager Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2026-01-04 18:18:11.035650",
+  "name": "Pending Finance Manager Approval",
+  "style": "",
+  "workflow_state_name": "Pending Finance Manager Approval"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "remove",
+  "modified": "2025-01-13 12:04:40.113800",
+  "name": "Rejected",
+  "style": "Danger",
+  "workflow_state_name": "Rejected"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "ok-sign",
+  "modified": "2025-01-13 12:04:40.107960",
+  "name": "Approved",
+  "style": "Success",
+  "workflow_state_name": "Approved"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Workflow State",
+  "icon": "",
+  "modified": "2025-03-12 13:09:31.271035",
+  "name": "Draft",
+  "style": "Warning",
+  "workflow_state_name": "Draft"
+ }
+]

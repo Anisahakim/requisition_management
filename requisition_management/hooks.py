@@ -117,13 +117,13 @@ app_license = "mit"
 # -----------
 # Permissions evaluated in scripted ways
 
-# permission_query_conditions = {
-# 	"Event": "frappe.desk.doctype.event.event.get_permission_query_conditions",
-# }
-#
-# has_permission = {
-# 	"Event": "frappe.desk.doctype.event.event.has_permission",
-# }
+permission_query_conditions = {
+	"Requisition Request": "requisition_management.requisition_management.permissions.requisition_request_query_conditions",
+}
+
+has_permission = {
+	"Requisition Request": "requisition_management.requisition_management.permissions.requisition_request_has_permission",
+}
 
 # DocType Class
 # ---------------
@@ -238,7 +238,11 @@ app_license = "mit"
 # Automatically update python controller files with type annotations for this app.
 # export_python_type_annotations = True
 
-# default_log_clearing_doctypes = {
-# 	"Logging DocType Name": 30  # days to retain logs
-# }
+
+fixtures = [
+    {"dt": "Role", "filters": [["name", "in", ["Branch Manager", "Finance Manager","Employee"]]]},
+    {"dt": "Workflow State", "filters": [["name", "in", ["Draft", "Pending Branch Manager Approval", "Pending Finance Manager Approval", "Approved", "Rejected"]]]},
+    {"dt": "Workflow", "filters": [["name", "=", "Requisition Workflow"]]},
+    {"dt": "Workflow Action Master", "filters": [["name", "in", ["Submit", "Approve", "Reject"]]]}
+]
 
